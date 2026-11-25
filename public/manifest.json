@@ -1,0 +1,17 @@
+{
+  "name": "DR TEE MONEY",
+  "short_name": "DR TEE MONEY",
+  "description": "Original DR TEE MONEY Skincare, Verified Automobiles & Quality Brand Deals",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
